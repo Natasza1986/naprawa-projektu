@@ -1,0 +1,24 @@
+<h2>Worklog</h2>
+
+<% if (error) { %>
+    <p class="error"><%= error %></p>
+<% } %>
+
+<% if (openEntry) { %>
+    <article class="card">
+        <h3>Aktywny task</h3>
+        <p><%= openEntry.description %></p>
+        <p><strong>Start:</strong> <%= openEntry.startTime.toLocaleString('pl-PL') %></p>
+        <form action="/worklogs/end" method="post">
+            <button type="submit">Zakończ task</button>
+        </form>
+    </article>
+<% } else { %>
+    <form action="/worklogs/start" method="post">
+        <label>
+            Opis taska
+            <input type="text" name="description" required>
+        </label>
+        <button type="submit">Rozpocznij task</button>
+    </form>
+<% } %>

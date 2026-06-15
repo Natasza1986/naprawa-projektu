@@ -1,0 +1,16 @@
+<h2>Historia</h2>
+
+<% if (!entries.length) { %>
+    <p>Brak wpisów.</p>
+<% } else { %>
+    <section class="cards">
+        <% entries.forEach(entry => { %>
+            <article class="card">
+                <h3><%= entry.description %></h3>
+                <p><strong>Status:</strong> <%= entry.status %></p>
+                <p><strong>Start:</strong> <%= entry.startTime ? entry.startTime.toLocaleString('pl-PL') : '-' %></p>
+                <p><strong>Koniec:</strong> <%= entry.endTime ? entry.endTime.toLocaleString('pl-PL') : '-' %></p>
+            </article>
+        <% }) %>
+    </section>
+<% } %>

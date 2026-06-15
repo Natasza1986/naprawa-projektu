@@ -1,0 +1,15 @@
+<h2>Dashboard</h2>
+
+<% if (!openEntries.length) { %>
+    <p>Brak aktywnych tasków.</p>
+<% } else { %>
+    <section class="cards">
+        <% openEntries.forEach(entry => { %>
+            <article class="card">
+                <h3><%= entry.description %></h3>
+                <p><strong>Użytkownik:</strong> <%= entry.displayName %></p>
+                <p><strong>Start:</strong> <%= entry.startTime.toLocaleString('pl-PL') %></p>
+            </article>
+        <% }) %>
+    </section>
+<% } %>

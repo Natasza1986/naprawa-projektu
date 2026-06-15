@@ -1,0 +1,77 @@
+Naprawione pliki i zmiany:
+
+1. package.json
+
+* Usunięto błąd składni JSON (zbędne „0”).
+* Naprawiono problem powodujący błąd EJSONPARSE podczas npm install.
+
+2. src/controllers/authController.js
+
+* Dodano obsługę logowania i wylogowania.
+* Dodano brakujące eksporty wymagane przez trasy.
+
+3. src/controllers/dashboardController.js
+
+* Dodano działający kontroler dashboardu.
+
+4. src/controllers/worklogController.js
+
+* Dodano obsługę worklogów i historii.
+
+5. src/controllers/adminController.js
+
+* Dodano obsługę panelu administratora.
+
+6. src/services/worklogService.js
+
+* Poprawiono błędy w serwisie worklogów.
+* Dodano brakujące funkcje.
+
+7. src/middleware/auth.js
+
+* Naprawiono sprawdzanie uprawnień administratora.
+
+8. src/routes/dashboardRoutes.js
+
+* Dodano wymaganie logowania.
+
+9. src/routes/worklogRoutes.js
+
+* Zabezpieczono trasy worklogów.
+
+10. src/routes/adminRoutes.js
+
+* Zabezpieczono panel administratora.
+
+11. src/app.js
+
+* Poprawiono obsługę błędów.
+* Usunięto problematyczne przekierowania.
+
+12. Widoki EJS
+
+* Dodano brakujące widoki:
+
+  * login.ejs
+  * dashboard.ejs
+  * worklog.ejs
+  * history.ejs
+  * admin.ejs
+
+13. Layout i partiale EJS
+
+* Naprawiono główny layout aplikacji.
+* Dodano brakujące pliki:
+
+  * head.ejs
+  * nav.ejs
+  * footer.ejs
+* Poprawiono ścieżki include.
+
+14. public/css/style.css
+
+* Dodano podstawowe style interfejsu.
+
+Ważne:
+
+* Uzupełniono brakujące pliki, które powodowały błędy przy uruchamianiu aplikacji.

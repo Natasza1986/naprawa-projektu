@@ -1,0 +1,23 @@
+<h2>Panel admina</h2>
+
+<h3>Użytkownicy</h3>
+<% if (!users.length) { %>
+    <p>Brak użytkowników.</p>
+<% } else { %>
+    <ul>
+        <% users.forEach(user => { %>
+            <li><%= user.displayName %> — <%= user.username %> — <%= user.role %></li>
+        <% }) %>
+    </ul>
+<% } %>
+
+<h3>Aktywne taski</h3>
+<% if (!openEntries.length) { %>
+    <p>Brak aktywnych tasków.</p>
+<% } else { %>
+    <ul>
+        <% openEntries.forEach(entry => { %>
+            <li><%= entry.displayName %>: <%= entry.description %></li>
+        <% }) %>
+    </ul>
+<% } %>
